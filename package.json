@@ -38,7 +38,7 @@
   "license": "MIT",
   "dependencies": {
     "agent-browser": "0.41.2",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.3.2",
     "tsx": "^4.19.0"
   },
   "devDependencies": {
